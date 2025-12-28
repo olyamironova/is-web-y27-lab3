@@ -1,0 +1,90 @@
+@use "../base/variables.scss" as *;
+
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 0 16px;
+  &__cont{
+    width: 340px;
+    margin: auto;
+  }
+  &__h2tittle {
+    font-size: 32px;
+    font-weight: 500;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 10px;
+  }
+  &__h3tittle {
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 25px
+  }
+  &__img-1 {
+    padding: 8px 0 8px;
+  }
+  &__img-2 {
+    padding: 8px 0 8px;
+  }
+  &__text-1 {
+    font-weight: 400;
+    font-style: initial;
+    font-size: 16px;
+    &__span {
+      font-weight: 500;
+      font-style: normal;
+      color: $ceramic;
+    }
+  }
+  &__text-2 {
+    font-weight: 400;
+    font-style: initial;
+    font-size: 16px;
+
+    &__span {
+      font-weight: 500;
+      font-style: normal;
+      color: $ceramic;
+    }
+  }
+}
+
+@media (min-width: 750px) {
+  .about {
+    padding: 16px 6em;
+    &__cont{
+      width: 530px;
+      margin: auto;
+    }
+  }
+}
+
+@media (min-width: 1199px) {
+  .about {
+    padding: 16px 2em;
+    &__cont{
+      display: flex;
+      padding: 1em;
+      gap: 3em;
+      width: auto;
+    }
+    &__img-1 {
+      width: 436px;
+      height: 250px;
+    }
+    &__img-2 {
+      width: 664px;
+      height: 250px;
+    }
+    &__all-1{
+      width: 420px;
+    }
+    &__all-2{
+      width: 640px;
+    }
+  }
+}

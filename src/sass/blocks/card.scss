@@ -1,0 +1,76 @@
+@use "../base/variables.scss" as *;
+
+.card{
+  margin: auto;
+  &__item{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #232323;
+    width: 308px;
+  }
+  &__title{
+    font-weight: 500;
+    font-style: normal;
+    font-size: 24px;
+    text-transform: uppercase;
+    width: 308px;
+  }
+  &__img{
+    min-width: 308px;
+    height: 240px;
+  }
+  &__p{
+    width: 308px;
+    padding: 1em;
+  }
+  &__title-btn{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+  }
+}
+
+@media (min-width: 767px) {
+  .card{
+    &__info{
+      display: flex;
+    }
+    &__title-btn{
+      justify-content: space-between;
+    }
+    &__item{
+      width: 670px;
+    }
+    &__p{
+      width: 670px;
+      padding: 1em;
+    }
+  }
+}
+@media (min-width: 1190px) {
+  .card{
+    &__title {
+      width: 170px;
+    }
+    &__item{
+      width: 545px;
+    }
+    &__p{
+      width: 545px;
+    }
+  }
+}
+@media (min-width: 1900px) {
+  .card{
+    &__title {
+      width: 280px;
+    }
+    &__item{
+      width: 655px;
+    }
+    &__p{
+      width: 655px;
+    }
+  }
+}

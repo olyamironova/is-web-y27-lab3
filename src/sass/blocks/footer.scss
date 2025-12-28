@@ -1,0 +1,178 @@
+@use "../base/variables.scss" as *;
+
+
+.foot{
+  background-color: #232323;
+}
+
+.footer{
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 3em;
+
+
+  p, h2, h3, h4{
+    color: #FAFAFA;
+  }
+
+  &__link-us{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: auto;
+    gap: 2em;
+  }
+
+  &__copyright{
+    display: block;
+    text-align: center;
+    background-color: #232323;
+    color: #FAFAFA;
+    padding: 2em;
+  }
+
+  &__newsletter{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    margin-top: 3em;
+
+    &__input{
+      width: 100%;
+      border-top: none;
+      border-right: none;
+      border-left: none;
+      border-bottom-color: #D9D9D9;
+      background-color: #232323;
+      color: #D9D9D9;
+      font-size: 14px;
+      max-width: 293px;
+    }
+
+    &__text{
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 100%;
+    }
+
+    &__terms{
+      text-decoration: none;
+      color: #A22DC6;
+    }
+
+    &__checkbox{
+      height: 15px;
+      width: 15px;
+    }
+  }
+
+  &__headers{
+    text-transform: uppercase;
+    font-size: 16px;
+    font-style: normal;
+    line-height: 100%;
+  }
+
+  &__link{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    text-decoration: none;
+    color: #FAFAFA;
+  }
+
+  &__checkbox{
+    display: flex;
+    gap: 0.2em;
+  }
+
+  &__discover{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+  }
+
+  &__links{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  &__shopping{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+  }
+
+  &__information{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+  }
+
+  &__inf{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+  }
+
+  &__follow-us{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    &__links{
+      display: flex;
+      gap: 0.5em;
+    }
+    &__icons{
+      height: 24px;
+      width: 24px;
+    }
+  }
+}
+
+@media (min-width: 767px) {
+  .footer {
+    margin: auto;
+    width: 740px;
+    &__link-us{
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      gap: 18.8em;
+    }
+  }
+}
+
+@media (min-width: 1199px) {
+  .footer {
+    width: 1140px;
+    justify-content: space-between;
+
+    &__inf{
+      margin-top: 3em;
+    }
+    &__follow-us{
+      margin-top: 3em;
+    }
+  }
+}
+
+@media (min-width: 1900px) {
+  .footer {
+    width: 1440px;
+    justify-content: space-around;
+    &__link-us{
+      gap: 30em;
+    }
+
+    &__inf{
+      margin-top: 3em;
+    }
+    &__follow-us{
+      margin-top: 3em;
+    }
+  }
+}

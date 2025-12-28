@@ -1,0 +1,46 @@
+@use "../base/variables.scss" as *;
+
+.info{
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+  padding: 20px;
+  margin: auto;
+  &__img{
+    width: 600px;
+    margin: auto;
+  }
+  &__text{
+    font-weight: 400;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 767px) {
+  .info{
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 1190px) {
+  .info{
+    margin: auto;
+    flex-direction: row;
+    justify-content: center;
+    max-width: 1140px;
+    &__img{
+
+    }
+    &__p{
+      display: flex;
+      flex-direction: column;
+      gap: 1em;
+    }
+  }
+}
+
+@media (min-width: 1900px) {
+  .info{
+    max-width: 1440px;
+  }
+}

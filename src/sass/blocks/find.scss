@@ -1,0 +1,44 @@
+@use "../base/variables.scss" as *;
+
+.find{
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+  margin: 2em auto;
+  align-items: center;
+  &__title{
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  &__map{
+    width: 340px;
+    height: 206px;
+  }
+}
+
+@media (min-width: 767px) {
+  .find{
+    &__map{
+      width: 663px;
+      height: 400px;
+    }
+  }
+}
+
+@media (min-width: 1190px) {
+  .find{
+    &__map{
+      height: 500px;
+    }
+  }
+}
+
+@media (min-width: 1900px) {
+  .find{
+    &__map{
+      width: 90%;
+    }
+  }
+}
